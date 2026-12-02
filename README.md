@@ -12,6 +12,7 @@
 
 | Project | What it proves | Stack |
 |---|---|---|
+| [**EcoCypher**](https://github.com/dhyeyrajpara05/ecocypher) ([Live](https://ecocypher.vercel.app)) | Live event CTF & Shark Tank platform built for Deakin Research & Technology Club: server-verified PBKDF2 flags, HMAC single-session enforcement + admin takeover alerts, Cloudflare Turnstile + rate limiting, Pyodide in-browser Python, real-time scoreboard & `/live` stage view, 64 Vitest tests. | React, TypeScript, Vite, Tailwind CSS, Framer Motion, Vercel Serverless, Upstash Redis, Pyodide, Cloudflare Turnstile, Vitest |
 | [**OpulX**](https://github.com/dhyeyrajpara05/opulx) | End-to-end app delivery. Used as the base for a CI/CD (Jenkins) HD project at Deakin. | Angular, TypeScript, Firebase/Firestore, Razorpay, Express, Docker, Jenkins CI/CD |
 | **Preety Salon** | Full-stack booking + e-commerce build | React, Node.js, Express |
 | **Deakin Detonator Toolkit (DDT)** | Open-source contributions to a GUI pentest toolkit. Co-lead, Design, Development & Integration stream (Hardhat Enterprises). | TypeScript, React |
@@ -27,8 +28,12 @@
 ## Stack
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
